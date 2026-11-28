@@ -1,0 +1,21 @@
+[project]
+name = "mk-enterprise-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "boto3>=1.44.13",
+    "fastapi>=0.165.0",
+    "glassflow-rius>=1.6.0",
+    "httpx>=0.29.0",
+    "jinja2>=3.1.6",
+    "langgraph>=1.2.24",
+    "pinecone>=10.3.0",
+    "psycopg[binary,pool]>=3.3.9",
+    "pydantic-settings>=2.16.3",
+    "pypdf>=7.2.0",
+    "python-docx>=1.2.0",
+    "python-dotenv>=1.2.4",
+    "uvicorn>=0.54.0",
+]
